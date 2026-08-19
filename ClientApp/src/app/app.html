@@ -1,0 +1,197 @@
+<header class="top-bar">
+  <div class="top-bar-content">
+    <div>
+      <h1>Bulletin Board</h1>
+      <p>Find something great or post your own ad</p>
+    </div>
+  </div>
+</header>
+
+<main class="page-container">
+
+  <section class="create-section">
+    <div class="section-heading">
+      <div>
+        <h2>Post a New Ad</h2>
+        <p>Add an item to the bulletin board</p>
+      </div>
+    </div>
+
+    <div class="create-form">
+      <input #title type="text" placeholder="Title">
+
+      <textarea #description placeholder="Description">
+      </textarea>
+
+      <div class="form-row">
+        <input #price type="number" placeholder="Price" min="0">
+        <input #createCategory type="text" placeholder="Category">
+        <input #imageUrl type="url" placeholder="Image URL (optional)">
+      </div>
+
+      <button class="primary-button" type="button" (click)="createAd(
+          title,
+          description,
+          price,
+          createCategory,
+          imageUrl
+        )">
+        Post Ad
+      </button>
+      @if (createError()) {
+      <p class="error-message">
+        {{ createError() }}
+      </p>
+      }
+    </div>
+  </section>
+
+  <section class="filters-section">
+    <h2>Search Ads</h2>
+
+    <div class="filters-grid">
+      <input #search type="text" placeholder="What are you looking for?">
+
+      <input #category type="text" placeholder="Category">
+
+      <input #minPrice type="number" placeholder="Min price">
+
+      <input #maxPrice type="number" placeholder="Max price">
+
+      <button class="search-button" type="button" (click)="applyFilters(
+          search.value,
+          category.value,
+          minPrice.value,
+          maxPrice.value
+        )">
+        Search
+      </button>
+    </div>
+  </section>
+
+  <section class="ads-section">
+
+    @if (isLoading()) {
+    <div class="status-message">
+      Loading ads...
+    </div>
+    } @else {
+
+    <div class="ads-heading">
+      <h2>Latest Ads</h2>
+      <span>{{ ads().length }} ads found</span>
+    </div>
+
+    @if (ads().length === 0) {
+    <div class="status-message">
+      No ads found.
+    </div>
+    } @else {
+
+    <div class="ads-grid">
+
+      @for (ad of ads(); track ad.id) {
+      <article class="ad-card">
+
+        @if (editingAdId() === ad.id) {
+
+        <div class="edit-form">
+          <h3>Edit Ad</h3>
+
+          <input #editTitle type="text" [value]="ad.title">
+          <textarea #editDescription [value]="ad.description">
+          </textarea>
+          <input #editPrice type="number" [value]="ad.price" min="0">
+          <input #editCategory type="text" [value]="ad.category">
+          <input #editImageUrl type="url" placeholder="Image URL (optional)" [value]="ad.imageUrl ?? ''">
+          <div class="card-actions">
+            <button class="primary-button" type="button" (click)="saveEdit(
+                        ad.id,
+                        editTitle,
+                        editDescription,
+                        editPrice,
+                        editCategory,
+                        editImageUrl
+
+                      )">
+              Save
+            </button>
+
+            <button class="secondary-button" type="button" (click)="cancelEdit()">
+              Cancel
+            </button>
+
+            @if (editError()) {
+            <p class="error-message">
+              {{ editError() }}
+            </p>
+            }
+          </div>
+        </div>
+
+        } @else {
+
+        <div class="ad-card-content">
+          @if (ad.imageUrl) {
+          <img class="ad-image" [src]="ad.imageUrl" [alt]="ad.title">
+          }
+          <span class="category-badge">
+            {{ ad.category }}
+          </span>
+
+          <h3>{{ ad.title }}</h3>
+
+          <p class="description">
+            {{ ad.description }}
+          </p>
+
+          <div class="price">
+            ₪{{ ad.price }}
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="secondary-button" type="button" (click)="startEdit(ad.id)">
+            Edit
+          </button>
+
+          <button class="danger-button" type="button" (click)="deleteAd(ad.id)">
+            Delete
+          </button>
+        </div>
+
+        }
+
+      </article>
+      }
+
+    </div>
+    }
+    }
+
+  </section>
+
+</main>
+
+@if (pendingDeleteId() !== null) {
+<div class="modal-backdrop">
+  <div class="modal">
+    <h2>Delete Ad?</h2>
+
+    <p>
+      Are you sure you want to delete this ad?
+      This action cannot be undone.
+    </p>
+
+    <div class="modal-actions">
+      <button class="secondary-button" type="button" (click)="cancelDelete()">
+        Cancel
+      </button>
+
+      <button class="danger-button" type="button" (click)="confirmDelete()">
+        Delete
+      </button>
+    </div>
+  </div>
+</div>
+}

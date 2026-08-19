@@ -1,0 +1,13 @@
+.vscode/
+.vs/
+
+**/bin/
+**/obj/
+
+**/node_modules/
+**/dist/
+**/.angular/
+
+*.user
+*.suo
+*.cache

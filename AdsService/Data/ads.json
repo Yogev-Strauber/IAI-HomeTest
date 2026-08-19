@@ -1,0 +1,101 @@
+[
+  {
+    "Id": 1,
+    "Title": "Gaming Laptop",
+    "Description": "Powerful laptop in excellent condition",
+    "Price": 7000,
+    "Category": "Electronics",
+    "ImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HP_Victus_15_gaming_laptop_side_view.jpg",
+    "CreatedAt": "2026-08-18T14:09:13.1373934Z"
+  },
+  {
+    "Id": 2,
+    "Title": "Office Chair",
+    "Description": "Comfortable ergonomic chair",
+    "Price": 450,
+    "Category": "Furniture",
+    "ImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sihoo_M57_mesh_office_chair_01.jpg",
+    "CreatedAt": "2026-08-18T14:09:33.5610378Z"
+  },
+  {
+    "Id": 3,
+    "Title": "iPhone 14",
+    "Description": "Used smartphone with 128GB storage",
+    "Price": 2200,
+    "Category": "Electronics",
+    "ImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Back_view_of_iPhone_14_Blue.jpg",
+    "CreatedAt": "2026-08-18T14:09:38.6107899Z"
+  },
+  {
+    "Id": 4,
+    "Title": "Mountain Bike",
+    "Description": "21-speed mountain bike in good condition",
+    "Price": 1200,
+    "Category": "Sports",
+    "ImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mountainbike.JPG",
+    "CreatedAt": "2026-08-18T14:00:00Z"
+  },
+  {
+    "Id": 5,
+    "Title": "Samsung 55 Inch TV",
+    "Description": "Smart TV in excellent condition",
+    "Price": 1800,
+    "Category": "Electronics",
+    "ImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/SamsungSmartTV.JPG",
+    "CreatedAt": "2026-08-18T14:05:00Z"
+  },
+  {
+    "Id": 6,
+    "Title": "Dining Table",
+    "Description": "Wooden dining table with six chairs",
+    "Price": 950,
+    "Category": "Furniture",
+    "ImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dinner_table_and_chairs.jpg",
+    "CreatedAt": "2026-08-18T14:10:00Z"
+  },
+  {
+    "Id": 7,
+    "Title": "PlayStation 5",
+    "Description": "PS5 console with two controllers",
+    "Price": 1900,
+    "Category": "Electronics",
+    "ImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/PlayStation_5_and_DualSense.jpg",
+    "CreatedAt": "2026-08-18T14:15:00Z"
+  },
+  {
+    "Id": 8,
+    "Title": "Coffee Machine",
+    "Description": "Automatic espresso machine in great condition",
+    "Price": 700,
+    "Category": "Appliances",
+    "ImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/SIEMENS-EQ.3-ESPRESSO-COFFEE-MACHINE.jpg",
+    "CreatedAt": "2026-08-18T14:20:00Z"
+  },
+  {
+    "Id": 9,
+    "Title": "MacBook Pro",
+    "Description": "Laptop with 16GB RAM and 512GB SSD",
+    "Price": 4550,
+    "Category": "Electronics",
+    "ImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MacBook_Pro_Retina_001.jpg",
+    "CreatedAt": "2026-08-18T14:25:00Z"
+  },
+  {
+    "Id": 10,
+    "Title": "Bookshelf",
+    "Description": "Large wooden bookshelf with five shelves",
+    "Price": 350,
+    "Category": "Furniture",
+    "ImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Book_Shelf.jpg",
+    "CreatedAt": "2026-08-18T14:30:00Z"
+  },
+  {
+    "Id": 11,
+    "Title": "Office Laptop",
+    "Description": "Comfortable laptop in excellent condition",
+    "Price": 1750,
+    "Category": "Electronics",
+    "ImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Laptop_on_a_neat_desk_(Unsplash).jpg",
+    "CreatedAt": "2026-08-19T15:08:40.2624716Z"
+  }
+]

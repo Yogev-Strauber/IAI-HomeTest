@@ -1,0 +1,6 @@
+@AdsService_HostAddress = http://localhost:5098
+
+GET {{AdsService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
